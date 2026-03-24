@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+
+<body>
+
+<div class="container">
+  <h2>My Reminders</h2>
+
+  <input type="text" id="title" placeholder="Reminder Title">
+  <input type="datetime-local" id="time">
+  <button onclick="addReminder()">Add Reminder</button>
+
+  <ul id="list"></ul>
+
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

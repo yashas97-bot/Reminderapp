@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Auth System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Login -->
+  <div id="loginBox">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Password">
+    <button onclick="login()">Login</button>
+
+    <p onclick="showSignup()">Create Account</p>
+    <p onclick="showForgot()">Forgot Password?</p>
+  </div>
+
+  <!-- Signup -->
+  <div id="signupBox" class="hidden">
+    <h2>Signup</h2>
+    <input type="email" id="signupEmail" placeholder="Email">
+    <input type="password" id="signupPassword" placeholder="Password">
+    <button onclick="signup()">Signup</button>
+
+    <p onclick="showLogin()">Already have account?</p>
+  </div>
+
+  <!-- Forgot -->
+  <div id="forgotBox" class="hidden">
+    <h2>Reset Password</h2>
+    <input type="email" id="forgotEmail" placeholder="Enter Email">
+    <button onclick="resetPassword()">Send Reset Link</button>
+
+    <p onclick="showLogin()">Back to Login</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
